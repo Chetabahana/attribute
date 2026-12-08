@@ -2,113 +2,21 @@
   "total_count": 2,
   "jobs": [
     {
-      "id": 147496713780,
-      "run_id": 48071905480,
+      "id": 147594000727,
+      "run_id": 48099310008,
       "workflow_name": "COmpendium of RElations: MEC30",
       "head_branch": "v0",
-      "run_url": "https://api.github.com/repos/Chetabahana/artifacts/actions/runs/48071905480",
+      "run_url": "https://api.github.com/repos/Chetabahana/artifacts/actions/runs/48099310008",
       "run_attempt": 1,
-      "node_id": "CR_kwDOMWS60s8AAAAiV30-NA",
+      "node_id": "CR_kwDOMWS60s8AAAAiXUm5Vw",
       "head_sha": "122038f0e29485d54840242ff6c0ff137ff58963",
-      "url": "https://api.github.com/repos/Chetabahana/artifacts/actions/jobs/147496713780",
-      "html_url": "https://github.com/Chetabahana/artifacts/actions/runs/48071905480/job/147496713780",
-      "status": "in_progress",
-      "conclusion": null,
-      "created_at": "2026-12-08T13:36:06Z",
-      "started_at": "2026-12-08T13:37:10Z",
-      "completed_at": null,
-      "name": "lexering (macos-15-intel, 2)",
-      "steps": [
-        {
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 1,
-          "started_at": "2026-12-08T13:37:11Z",
-          "completed_at": "2026-12-08T13:37:51Z"
-        },
-        {
-          "name": "📥 Checkout",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 2,
-          "started_at": "2026-12-08T13:37:51Z",
-          "completed_at": "2026-12-08T13:37:59Z"
-        },
-        {
-          "name": "⚙️ Build Maps",
-          "status": "in_progress",
-          "conclusion": null,
-          "number": 3,
-          "started_at": "2026-12-08T13:37:59Z",
-          "completed_at": null
-        },
-        {
-          "name": "🪂 Feed Mapping",
-          "status": "pending",
-          "conclusion": null,
-          "number": 4,
-          "started_at": null,
-          "completed_at": null
-        },
-        {
-          "name": "🏃‍♂️ Lexering Runner",
-          "status": "pending",
-          "conclusion": null,
-          "number": 5,
-          "started_at": null,
-          "completed_at": null
-        },
-        {
-          "name": "📋 Generate Outputs",
-          "status": "pending",
-          "conclusion": null,
-          "number": 6,
-          "started_at": null,
-          "completed_at": null
-        },
-        {
-          "name": "Post ⚙️ Build Maps",
-          "status": "pending",
-          "conclusion": null,
-          "number": 11,
-          "started_at": null,
-          "completed_at": null
-        },
-        {
-          "name": "Post 📥 Checkout",
-          "status": "pending",
-          "conclusion": null,
-          "number": 12,
-          "started_at": null,
-          "completed_at": null
-        }
-      ],
-      "check_run_url": "https://api.github.com/repos/Chetabahana/artifacts/check-runs/147496713780",
-      "labels": [
-        "macos-15-intel"
-      ],
-      "runner_id": 1000019430,
-      "runner_name": "GitHub Actions 1000019430",
-      "runner_group_id": 0,
-      "runner_group_name": "GitHub Actions"
-    },
-    {
-      "id": 147496714260,
-      "run_id": 48071905480,
-      "workflow_name": "COmpendium of RElations: MEC30",
-      "head_branch": "v0",
-      "run_url": "https://api.github.com/repos/Chetabahana/artifacts/actions/runs/48071905480",
-      "run_attempt": 1,
-      "node_id": "CR_kwDOMWS60s8AAAAiV31AFA",
-      "head_sha": "122038f0e29485d54840242ff6c0ff137ff58963",
-      "url": "https://api.github.com/repos/Chetabahana/artifacts/actions/jobs/147496714260",
-      "html_url": "https://github.com/Chetabahana/artifacts/actions/runs/48071905480/job/147496714260",
+      "url": "https://api.github.com/repos/Chetabahana/artifacts/actions/jobs/147594000727",
+      "html_url": "https://github.com/Chetabahana/artifacts/actions/runs/48099310008/job/147594000727",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-08T13:36:06Z",
-      "started_at": "2026-12-08T13:36:08Z",
-      "completed_at": "2026-12-08T13:37:08Z",
+      "created_at": "2026-12-08T15:54:35Z",
+      "started_at": "2026-12-08T15:56:57Z",
+      "completed_at": "2026-12-08T15:58:02Z",
       "name": "lexering (ubuntu-latest, 1)",
       "steps": [
         {
@@ -116,80 +24,116 @@
           "status": "completed",
           "conclusion": "success",
           "number": 1,
-          "started_at": "2026-12-08T13:36:09Z",
-          "completed_at": "2026-12-08T13:36:38Z"
+          "started_at": "2026-12-08T15:56:58Z",
+          "completed_at": "2026-12-08T15:57:25Z"
         },
         {
           "name": "📥 Checkout",
           "status": "completed",
           "conclusion": "success",
           "number": 2,
-          "started_at": "2026-12-08T13:36:38Z",
-          "completed_at": "2026-12-08T13:36:39Z"
+          "started_at": "2026-12-08T15:57:25Z",
+          "completed_at": "2026-12-08T15:57:26Z"
         },
         {
           "name": "⚙️ Build Maps",
           "status": "completed",
           "conclusion": "success",
           "number": 3,
-          "started_at": "2026-12-08T13:36:39Z",
-          "completed_at": "2026-12-08T13:37:04Z"
+          "started_at": "2026-12-08T15:57:26Z",
+          "completed_at": "2026-12-08T15:57:58Z"
         },
         {
           "name": "🪂 Feed Mapping",
           "status": "completed",
           "conclusion": "skipped",
           "number": 4,
-          "started_at": "2026-12-08T13:37:04Z",
-          "completed_at": "2026-12-08T13:37:04Z"
+          "started_at": "2026-12-08T15:57:58Z",
+          "completed_at": "2026-12-08T15:57:58Z"
         },
         {
           "name": "🏃‍♂️ Lexering Runner",
           "status": "completed",
           "conclusion": "skipped",
           "number": 5,
-          "started_at": "2026-12-08T13:37:04Z",
-          "completed_at": "2026-12-08T13:37:04Z"
+          "started_at": "2026-12-08T15:57:58Z",
+          "completed_at": "2026-12-08T15:57:58Z"
         },
         {
           "name": "📋 Generate Outputs",
           "status": "completed",
           "conclusion": "success",
           "number": 6,
-          "started_at": "2026-12-08T13:37:04Z",
-          "completed_at": "2026-12-08T13:37:04Z"
+          "started_at": "2026-12-08T15:57:58Z",
+          "completed_at": "2026-12-08T15:57:59Z"
         },
         {
           "name": "Post ⚙️ Build Maps",
           "status": "completed",
           "conclusion": "success",
           "number": 11,
-          "started_at": "2026-12-08T13:37:04Z",
-          "completed_at": "2026-12-08T13:37:04Z"
+          "started_at": "2026-12-08T15:57:59Z",
+          "completed_at": "2026-12-08T15:57:59Z"
         },
         {
           "name": "Post 📥 Checkout",
           "status": "completed",
           "conclusion": "success",
           "number": 12,
-          "started_at": "2026-12-08T13:37:04Z",
-          "completed_at": "2026-12-08T13:37:05Z"
+          "started_at": "2026-12-08T15:57:59Z",
+          "completed_at": "2026-12-08T15:57:59Z"
         },
         {
           "name": "Complete job",
           "status": "completed",
           "conclusion": "success",
           "number": 13,
-          "started_at": "2026-12-08T13:37:05Z",
-          "completed_at": "2026-12-08T13:37:05Z"
+          "started_at": "2026-12-08T15:57:59Z",
+          "completed_at": "2026-12-08T15:57:59Z"
         }
       ],
-      "check_run_url": "https://api.github.com/repos/Chetabahana/artifacts/check-runs/147496714260",
+      "check_run_url": "https://api.github.com/repos/Chetabahana/artifacts/check-runs/147594000727",
       "labels": [
         "ubuntu-latest"
       ],
-      "runner_id": 1000019429,
-      "runner_name": "GitHub Actions 1000019429",
+      "runner_id": 1000019455,
+      "runner_name": "GitHub Actions 1000019455",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 147594001461,
+      "run_id": 48099310008,
+      "workflow_name": "COmpendium of RElations: MEC30",
+      "head_branch": "v0",
+      "run_url": "https://api.github.com/repos/Chetabahana/artifacts/actions/runs/48099310008",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOMWS60s8AAAAiXUm8NQ",
+      "head_sha": "122038f0e29485d54840242ff6c0ff137ff58963",
+      "url": "https://api.github.com/repos/Chetabahana/artifacts/actions/jobs/147594001461",
+      "html_url": "https://github.com/Chetabahana/artifacts/actions/runs/48099310008/job/147594001461",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-08T15:54:35Z",
+      "started_at": "2026-12-08T16:03:47Z",
+      "completed_at": null,
+      "name": "lexering (macos-15-intel, 2)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 1,
+          "started_at": "2026-12-08T16:03:35Z",
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Chetabahana/artifacts/check-runs/147594001461",
+      "labels": [
+        "macos-15-intel"
+      ],
+      "runner_id": 1000019458,
+      "runner_name": "GitHub Actions 1000019458",
       "runner_group_id": 0,
       "runner_group_name": "GitHub Actions"
     }
